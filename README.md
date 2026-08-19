@@ -1,5 +1,8 @@
-## Hi there 👋
-
+# Hi there 👋
+## 🔭 Jurgen Axel Coss Moncada
+## 🌱 Ingeniería en Ciencia de Datos e Inteligencia Artificial
+## 💬 Matricula: 268291
+## 📫 al268291@alumnos.uacj.mx
 <!--
 **JCoss94/JCoss94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
